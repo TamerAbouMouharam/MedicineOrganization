@@ -1,0 +1,33 @@
+```
+# Build artifacts
+bin/
+obj/
+*.dll
+*.exe
+*.pdb
+*.config
+*.runtimeconfig.json
+
+# Dependencies
+packages/
+node_modules/
+lib/
+
+# Logs
+*.log
+
+# Environment
+.env
+.env.local
+*.env.*
+
+# Editors
+.vscode/
+.idea/
+*.userprefs
+*.user
+
+# OS
+.DS_Store
+Thumbs.db
+```

@@ -1,3 +1,5 @@
+using MedicineOrganization.Api.Authorization;
+using MedicineOrganization.Api.Endpoints;
 using MedicineOrganization.Data;
 using Microsoft.EntityFrameworkCore;
 
@@ -7,7 +9,27 @@ builder.Services.AddDbContext<MedicalAppDbContext>(options =>
     options.UseNpgsql(builder.Configuration.GetConnectionString("DefaultConnection"),
         npgsqlOptions => npgsqlOptions.UseNetTopologySuite()));
 
+// Add custom authentication and authorization
+builder.Services.AddCustomAuth(builder.Configuration);
+
+// Add OpenAPI/Swagger support
+builder.Services.AddEndpointsApiExplorer();
+builder.Services.AddSwaggerGen();
+
 var app = builder.Build();
+
+// Configure the HTTP request pipeline
+if (app.Environment.IsDevelopment())
+{
+    app.UseSwagger();
+    app.UseSwaggerUI();
+}
+
+app.UseAuthentication();
+app.UseAuthorization();
+
+// Map endpoints
+app.MapPrescriptionEndpoints();
 
 app.MapGet("/", () => "Hello World!");
 
