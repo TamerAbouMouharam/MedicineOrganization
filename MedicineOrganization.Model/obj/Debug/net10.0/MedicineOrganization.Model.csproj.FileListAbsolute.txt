@@ -1,0 +1,11 @@
+C:\Users\MEDIA\Desktop\Final Project\MedicineOrganization\MedicineOrganization.Model\bin\Debug\net10.0\MedicineOrganization.Model.deps.json
+C:\Users\MEDIA\Desktop\Final Project\MedicineOrganization\MedicineOrganization.Model\bin\Debug\net10.0\MedicineOrganization.Model.dll
+C:\Users\MEDIA\Desktop\Final Project\MedicineOrganization\MedicineOrganization.Model\bin\Debug\net10.0\MedicineOrganization.Model.pdb
+C:\Users\MEDIA\Desktop\Final Project\MedicineOrganization\MedicineOrganization.Model\obj\Debug\net10.0\MedicineOrganization.Model.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\MEDIA\Desktop\Final Project\MedicineOrganization\MedicineOrganization.Model\obj\Debug\net10.0\MedicineOrganization.Model.AssemblyInfoInputs.cache
+C:\Users\MEDIA\Desktop\Final Project\MedicineOrganization\MedicineOrganization.Model\obj\Debug\net10.0\MedicineOrganization.Model.AssemblyInfo.cs
+C:\Users\MEDIA\Desktop\Final Project\MedicineOrganization\MedicineOrganization.Model\obj\Debug\net10.0\MedicineOrganization.Model.csproj.CoreCompileInputs.cache
+C:\Users\MEDIA\Desktop\Final Project\MedicineOrganization\MedicineOrganization.Model\obj\Debug\net10.0\MedicineOrganization.Model.dll
+C:\Users\MEDIA\Desktop\Final Project\MedicineOrganization\MedicineOrganization.Model\obj\Debug\net10.0\refint\MedicineOrganization.Model.dll
+C:\Users\MEDIA\Desktop\Final Project\MedicineOrganization\MedicineOrganization.Model\obj\Debug\net10.0\MedicineOrganization.Model.pdb
+C:\Users\MEDIA\Desktop\Final Project\MedicineOrganization\MedicineOrganization.Model\obj\Debug\net10.0\ref\MedicineOrganization.Model.dll

@@ -1,0 +1,19 @@
+{
+  "version": 2,
+  "dgSpecHash": "YCiH0knQb6U=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\MEDIA\\Desktop\\Final Project\\MedicineOrganization\\MedicineOrganization.Api\\MedicineOrganization.Api.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\MEDIA\\.nuget\\packages\\microsoft.entityframeworkcore\\10.0.0\\microsoft.entityframeworkcore.10.0.0.nupkg.sha512",
+    "C:\\Users\\MEDIA\\.nuget\\packages\\microsoft.entityframeworkcore.abstractions\\10.0.0\\microsoft.entityframeworkcore.abstractions.10.0.0.nupkg.sha512",
+    "C:\\Users\\MEDIA\\.nuget\\packages\\microsoft.entityframeworkcore.analyzers\\10.0.0\\microsoft.entityframeworkcore.analyzers.10.0.0.nupkg.sha512",
+    "C:\\Users\\MEDIA\\.nuget\\packages\\microsoft.entityframeworkcore.relational\\10.0.0\\microsoft.entityframeworkcore.relational.10.0.0.nupkg.sha512",
+    "C:\\Users\\MEDIA\\.nuget\\packages\\nettopologysuite\\2.6.0\\nettopologysuite.2.6.0.nupkg.sha512",
+    "C:\\Users\\MEDIA\\.nuget\\packages\\nettopologysuite.io.postgis\\2.1.0\\nettopologysuite.io.postgis.2.1.0.nupkg.sha512",
+    "C:\\Users\\MEDIA\\.nuget\\packages\\npgsql\\10.0.0\\npgsql.10.0.0.nupkg.sha512",
+    "C:\\Users\\MEDIA\\.nuget\\packages\\npgsql.entityframeworkcore.postgresql\\10.0.0\\npgsql.entityframeworkcore.postgresql.10.0.0.nupkg.sha512",
+    "C:\\Users\\MEDIA\\.nuget\\packages\\npgsql.entityframeworkcore.postgresql.nettopologysuite\\10.0.0\\npgsql.entityframeworkcore.postgresql.nettopologysuite.10.0.0.nupkg.sha512",
+    "C:\\Users\\MEDIA\\.nuget\\packages\\npgsql.nettopologysuite\\10.0.0\\npgsql.nettopologysuite.10.0.0.nupkg.sha512"
+  ],
+  "logs": []
+}

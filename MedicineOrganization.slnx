@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="MedicineOrganization.Api/MedicineOrganization.Api.csproj" />
+  <Project Path="MedicineOrganization.Data/MedicineOrganization.Data.csproj" />
+  <Project Path="MedicineOrganization.Model/MedicineOrganization.Model.csproj" />
+</Solution>

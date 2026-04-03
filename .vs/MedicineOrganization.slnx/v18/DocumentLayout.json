@@ -1,0 +1,37 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\MEDIA\\Desktop\\Final Project\\MedicineOrganization\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{0B473A11-AD26-E6C7-FA14-8700DDF92086}|MedicineOrganization.Data\\MedicineOrganization.Data.csproj|c:\\users\\media\\desktop\\final project\\medicineorganization\\medicineorganization.data\\pharamacycontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0B473A11-AD26-E6C7-FA14-8700DDF92086}|MedicineOrganization.Data\\MedicineOrganization.Data.csproj|solutionrelative:medicineorganization.data\\pharamacycontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "PharamacyContext.cs",
+              "DocumentMoniker": "C:\\Users\\MEDIA\\Desktop\\Final Project\\MedicineOrganization\\MedicineOrganization.Data\\PharamacyContext.cs",
+              "RelativeDocumentMoniker": "MedicineOrganization.Data\\PharamacyContext.cs",
+              "ToolTip": "C:\\Users\\MEDIA\\Desktop\\Final Project\\MedicineOrganization\\MedicineOrganization.Data\\PharamacyContext.cs",
+              "RelativeToolTip": "MedicineOrganization.Data\\PharamacyContext.cs",
+              "ViewState": "AgIAACwAAAAAAAAAAAAAwA4AAAA5AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-03T02:58:23.231Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

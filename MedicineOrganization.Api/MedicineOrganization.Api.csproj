@@ -1,0 +1,14 @@
+<Project Sdk="Microsoft.NET.Sdk.Web">
+
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\MedicineOrganization.Data\MedicineOrganization.Data.csproj" />
+    <ProjectReference Include="..\MedicineOrganization.Model\MedicineOrganization.Model.csproj" />
+  </ItemGroup>
+
+</Project>
