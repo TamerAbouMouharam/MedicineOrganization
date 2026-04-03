@@ -30,6 +30,19 @@ app.UseAuthorization();
 
 // Map endpoints
 app.MapPrescriptionEndpoints();
+app.MapPharmacyEndpoints();
+app.MapPatientEndpoints();
+app.MapMedicineEndpoints();
+app.MapFactoryEndpoints();
+app.MapChemicalEndpoints();
+app.MapCompoundingEndpoints();
+app.MapPharmacyMedicineEndpoints();
+app.MapDoseScheduleEndpoints();
+app.MapObservationSessionEndpoints();
+app.MapObservationEndpoints();
+app.MapSymptomMeasurementEndpoints();
+app.MapSymptomDefinitionEndpoints();
+app.MapMeasurementDefinitionEndpoints();
 
 app.MapGet("/", () => "Hello World!");
 
